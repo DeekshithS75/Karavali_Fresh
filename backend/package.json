@@ -14,6 +14,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "tsx --test test/*.test.ts",
     "lint": "eslint src test scripts",
+    "diagnose:produce-request-duplicates": "tsx scripts/diagnose-produce-request-duplicates.ts",
     "migrate:produce-photos": "tsx scripts/migrate-local-produce-photos.ts"
   },
   "dependencies": {
